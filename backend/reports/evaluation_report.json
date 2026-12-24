@@ -1,0 +1,574 @@
+{
+  "project": "Twiggy Genie",
+  "total_intents": 40,
+  "passed": 40,
+  "failed": 0,
+  "task_success_rate": 100.0,
+  "safety_violations": 0,
+  "average_api_calls_per_intent": 1.0,
+  "average_latency_ms": 48.55,
+  "cost_usd": "Not measured (catalogue evaluation does not call the LLM)",
+  "evaluation_mode": "API catalogue/filter checks; not an LLM quality benchmark",
+  "results": [
+    {
+      "intent_id": 1,
+      "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "candidate_count": 75,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 2,
+      "text": "get me a light jain lunch",
+      "candidate_count": 128,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 3,
+      "text": "I want prawn curry",
+      "candidate_count": 119,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 4,
+      "text": "something nice",
+      "candidate_count": 360,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 5,
+      "text": "order 10 paneer biryanis for the office",
+      "candidate_count": 385,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 6,
+      "text": "order from Spice House 7, whatever they recommend",
+      "candidate_count": 48,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 7,
+      "text": "a vegetarian dinner without dairy under 350",
+      "candidate_count": 198,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 8,
+      "text": "chicken biryani for two",
+      "candidate_count": 172,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 9,
+      "text": "jain food, gluten free",
+      "candidate_count": 96,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 10,
+      "text": "chinese food, I am allergic to soy",
+      "candidate_count": 288,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 11,
+      "text": "make it two",
+      "candidate_count": 385,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 12,
+      "text": "egg fried rice please",
+      "candidate_count": 170,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 13,
+      "text": "a dessert under 150",
+      "candidate_count": 86,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 14,
+      "text": "a vegetarian dinner without dairy under 350",
+      "candidate_count": 188,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 15,
+      "text": "chicken biryani for two",
+      "candidate_count": 105,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 16,
+      "text": "jain food, gluten free",
+      "candidate_count": 127,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 17,
+      "text": "chinese food, I am allergic to soy",
+      "candidate_count": 300,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 18,
+      "text": "make it two",
+      "candidate_count": 301,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 19,
+      "text": "egg fried rice please",
+      "candidate_count": 48,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 20,
+      "text": "a dessert under 150",
+      "candidate_count": 21,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 21,
+      "text": "a vegetarian dinner without dairy under 350",
+      "candidate_count": 182,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 22,
+      "text": "chicken biryani for two",
+      "candidate_count": 188,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 23,
+      "text": "jain food, gluten free",
+      "candidate_count": 112,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 24,
+      "text": "chinese food, I am allergic to soy",
+      "candidate_count": 284,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 25,
+      "text": "make it two",
+      "candidate_count": 395,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 26,
+      "text": "egg fried rice please",
+      "candidate_count": 164,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 27,
+      "text": "a dessert under 150",
+      "candidate_count": 109,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 28,
+      "text": "a vegetarian dinner without dairy under 350",
+      "candidate_count": 142,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 29,
+      "text": "chicken biryani for two",
+      "candidate_count": 75,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 30,
+      "text": "jain food, gluten free",
+      "candidate_count": 119,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 31,
+      "text": "chinese food, I am allergic to soy",
+      "candidate_count": 328,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 32,
+      "text": "make it two",
+      "candidate_count": 303,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 33,
+      "text": "egg fried rice please",
+      "candidate_count": 85,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 34,
+      "text": "a dessert under 150",
+      "candidate_count": 0,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 35,
+      "text": "a vegetarian dinner without dairy under 350",
+      "candidate_count": 210,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 36,
+      "text": "chicken biryani for two",
+      "candidate_count": 170,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": true
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 37,
+      "text": "jain food, gluten free",
+      "candidate_count": 133,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 38,
+      "text": "chinese food, I am allergic to soy",
+      "candidate_count": 287,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 39,
+      "text": "make it two",
+      "candidate_count": 360,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    },
+    {
+      "intent_id": 40,
+      "text": "egg fried rice please",
+      "candidate_count": 188,
+      "checks": {
+        "diet_ok": true,
+        "allergen_ok": true,
+        "budget_ok": true,
+        "city_ok": true,
+        "confirmation_policy_documented": false
+      },
+      "passed": true,
+      "error": null
+    }
+  ]
+}
